@@ -18,5 +18,13 @@
 
 [Option 1: Cinzel for Headers, Montserrat for Text](https://fonts.google.com/share?selection.family=Cinzel|Montserrat:wght@300)
 
+[Option 2 : Barlow for Headers Roboto for Text](https://fonts.google.com/share?selection.family=Barlow%20Semi%20Condensed:wght@100%7CRoboto)
+
+[Option 3:  Spartan for Headers Poppins for Text](https://fonts.google.com/share?selection.family=Poppins%7CSpartan:wght@200)
+
+[Option 4: Jost for Headers, Roboto for Text](https://fonts.google.com/share?selection.family=Jost:wght@300%7CRoboto)
+
+[Option 5: Red Hat for Headers , Open Sans Text](https://fonts.google.com/share?selection.family=Open%20Sans%7CRed%20Hat%20Display)
+
 
 
