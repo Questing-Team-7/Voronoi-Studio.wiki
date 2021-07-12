@@ -5,7 +5,7 @@ Current Colors:
 * Footer Background: #5F7C8C, Slate Gray, (95,124,140)
 
 Proposed Color: 
-[Sweet Brown ](https://coolors.co/121619-a63d40-fff8f0-5f7c8c-ffcab1)
+[Sweet Brown ](https://coolors.co/121619-a63d40-fff8f0-5f7c8c-ffcab1) - Highlights
 
 
 
