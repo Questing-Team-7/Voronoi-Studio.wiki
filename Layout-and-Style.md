@@ -4,3 +4,9 @@ Current Colors:
 * Text Hover: #FFCAB1, Apricot, (255,202,177)
 * Footer Background: #5F7C8C, Slate Gray, (95,124,140)
 
+Proposed Color: 
+
+![](https://coolors.co/121619-a63d40-fff8f0-5f7c8c-ffcab1)
+
+
+
