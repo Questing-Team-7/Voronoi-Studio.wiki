@@ -14,6 +14,9 @@
   * dropdown or tree underneath with individual art piece links/titles
 * credits(artist data vis?, artist names?, link to met api?)
 
+# Font Options
+
+[Option 1: Cinzel for Headers, Montserrat for Text](https://fonts.google.com/share?selection.family=Cinzel|Montserrat:wght@300)
 
 
 
