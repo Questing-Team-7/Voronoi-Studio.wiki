@@ -1,3 +1,5 @@
-<The voice of Voronoi Studio>
+**The voice of Voronoi Studio**
 Facts:
+* 
 Essay: 
+* 
