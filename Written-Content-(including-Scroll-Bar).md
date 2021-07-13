@@ -1,7 +1,7 @@
 **The voice of Voronoi Studio**
-Facts:
+> Facts:
 * something about woman artists probably
-Essay: 
+> Essay: 
 * explanation of voronois + selections
-Project Description:
+> Project Description:
 * explanation of VS
