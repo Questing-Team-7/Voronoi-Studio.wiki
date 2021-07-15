@@ -20,4 +20,6 @@ In stark contrast to the availability of work from American and major European c
 ####
 > Project Description:
 * something about how NY is a center for progressive reform/advocacy
-* Voronoi Studio takes a critical look at "The Metropolitan Museum of Art’s Digital Collection Open Access data. The Met’s collection spans over 5,000 years and includes roughly one and a half million objects from an array of cultures; over 460,000 of these artworks are in the online database" (paraphrase later).  We wanted to highlight the disparity in representation from male and anglo-european artists. and 
+* Voronoi Studio takes a critical look at "The Metropolitan Museum of Art’s Digital Collection Open Access data. 
+
+The Met’s digital collection contains over 375,000 pieces of artwork available through the Open Access program.  We wanted to highlight the disproportionate representation of male and western artists, as compared to female and non-western artists. We've chosen art work depicting women created by women artists and juxtaposed that with only nude paintings of women by male artists.  We also looked at the Met's "highlighted" works and chose American pieces to contrast with pieces from underrepresented countries.
