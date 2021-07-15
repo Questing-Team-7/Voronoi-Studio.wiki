@@ -3,6 +3,8 @@
 * There are 107 pieces of highlighted work from NY, but only 177 from all of Africa.
 * 63% of undergraduates studying creative arts and design were female. However, only 29% of the artists represented by London’s prominent galleries were women
 * only 24% of museum directors were women; making 71 cents for every dollar that their male counterparts made despite these galleries’ $15 million budgets. It should also be mentioned that in 2013, not a single artist in the top 100 auction sales was female.
+* The met has three departments dedicated to European art, and one department dedicated to "Arts of Africa, Oceania, and the Americas," which was previously the Museum of Primitive Art. 
+
 #### women by women:
 * The 17 pieces in Women By Women are all the oil paintings we could find by women featuring women via the MET API
 * Only 3 of these pieces are featured
