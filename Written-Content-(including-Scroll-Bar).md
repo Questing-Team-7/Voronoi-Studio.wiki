@@ -9,5 +9,7 @@
 * explanation of voronois + selections
 #### women by women
  This Voronoi consists of art by women with at least one woman subject. Originally, the plan was to only use works highlighted by The Met, but there were only 3. I decided to limit my selection to just oil paintings in order to create a cohesive look
+#### Highlighted American
+We wanted to acknowledge the problematic Eurocentric lens that prominent institutions like the Metropolitan Museum present. The paintings included in this voronoi were the result of a simple query into the Met's highlighted works and contained the parameter "Location: New York." It yielded over 50 results, resulting in more complex voronoi than its underrepresented counterpart. Details that are noteworthy include the stark lack of people of color as subjects, and the fact that only three paintings are by women artists (two of which are by the same woman).
 > Project Description:
 * explanation of VS
