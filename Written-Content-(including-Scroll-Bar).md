@@ -10,6 +10,7 @@
 #### women by women
  This Voronoi consists of art by women with at least one woman subject. Originally, the plan was to only use works highlighted by The Met, but there were only 3. I decided to limit my selection to just oil paintings in order to create a cohesive look
 #### women by men
+Of the 14,350 artworks featured in the Modern and Contemporary Art Collection, 2,027 artworks are by women while 10,829 are by men. It’s hard to read those numbers without thinking of the question posed by the Guerrilla Girls 1989 piece, ‘Do Women Have To Be Naked To Get Into the Met Museum?” At the time of the creation less than 5% of the artists in the Modern Art Sections were women, while 85% of the nudes featured in the Met are of  women.
 #### Highlighted American
 We wanted to acknowledge the problematic Eurocentric lens that prominent institutions like the Metropolitan Museum present. The paintings included in this voronoi were the result of a simple query into the Met's highlighted works and contained the parameter "Location: New York." It yielded over 50 results, resulting in more complex voronoi than its underrepresented counterpart. Details that are noteworthy include the stark lack of people of color (BIPOC) as subjects, and the fact that only three paintings are by women artists (two of which are by the same woman).
 
