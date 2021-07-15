@@ -12,5 +12,11 @@
 #### women by men
 #### Highlighted American
 We wanted to acknowledge the problematic Eurocentric lens that prominent institutions like the Metropolitan Museum present. The paintings included in this voronoi were the result of a simple query into the Met's highlighted works and contained the parameter "Location: New York." It yielded over 50 results, resulting in more complex voronoi than its underrepresented counterpart. Details that are noteworthy include the stark lack of people of color (BIPOC) as subjects, and the fact that only three paintings are by women artists (two of which are by the same woman).
+
+
+#### Highlighted Non-european
+In stark contrast to the availability of work from American and major European countries, this piece shows art from countries with very limited highlighted work.  Many countries have no available paintings in the Highlights section.  While there are so many from New York, there are just 4 from India, 1 from Korea, 3 from Japan, to name only a few.  There are 3 from all of Africa.  These images all come from countries that are largely underrepresented in the chosen “highlights” of the Met, but also in the collection at large.  Most are  from Middle Eastern or Eastern countries.
+
+####
 > Project Description:
-* Voronoi Studio takes a critical look at "The Metropolitan Museum of Art’s Digital Collection Open Access data. The Met’s collection spans over 5,000 years and includes roughly one and a half million objects from an array of cultures; over 460,000 of these artworks are in the online database" (paraphrase later). 
+* Voronoi Studio takes a critical look at "The Metropolitan Museum of Art’s Digital Collection Open Access data. The Met’s collection spans over 5,000 years and includes roughly one and a half million objects from an array of cultures; over 460,000 of these artworks are in the online database" (paraphrase later).  We wanted to highlight the disparity in representation from male and anglo-european artists. and 
