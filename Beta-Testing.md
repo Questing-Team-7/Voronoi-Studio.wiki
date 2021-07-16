@@ -47,6 +47,7 @@ ESSAY
 - maybe add something visual to break it up(chart,bargraph)
 - I'd love to have a few women or non-binary artists throughout history highlighted. Possibly just a small paragraph on who they were and what their perspective was in that history in time.
    - more static art pieces, promoting art by women+ and non binary and BIPOC artists
+- add more content to blurbs 
 
 
 VORONOI 
